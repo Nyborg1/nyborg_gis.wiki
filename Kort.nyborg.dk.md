@@ -7,8 +7,11 @@ Der er oprettet et nyt skema på //gc2.nyborg.dk/admin/nyborg_gis/**__05_07_sned
 
 På whitelist til eksternt site tilføjes **__05_07_snedrydning_**
 
-Der tilføjes tags til alle de datasæt, som skal medtages eksternt
+Der tilføjes tags til de datasæt, som skal medtages eksternt - indtil vider kun skemaet "vinter"
+De 2 tabeller skal være åbnet fra start ?
 
 Website / indstillinger kopieres med cron hver nat. 
 
 Data synkroniseres ??
+
+*. vinterconfig skal være fast inden fredag d. 14/10 indtil vintersæson er færdig
