@@ -8,6 +8,7 @@ Der er oprettet et nyt skema på //gc2.nyborg.dk/admin/nyborg_gis/**__05_07_sned
 Det eksterne skema **__05_07_snedrydning_**  skal tilføjes 
 Hvor ligger 'whitelist' på Linux 172.16.1.99 ? 
 
+Den ligger her: /opt/gc2/nyborg/sync/whitelist.txt
 
 Der tilføjes tags til de datasæt, som skal medtages eksternt - indtil vider kun skemaet "vinter"
 De 2 tabeller skal være åbne fra start ?
