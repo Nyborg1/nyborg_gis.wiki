@@ -14,4 +14,4 @@ Website / indstillinger kopieres med cron hver nat.
 
 Data synkroniseres ??
 
-*. vinterconfig skal være fast inden fredag d. 14/10 indtil vintersæson er færdig
+*. vinterconfig skal være fast inden fredag d. 14/10 og må ikke ændres grundlæggende får vintersæsonen er ovre
