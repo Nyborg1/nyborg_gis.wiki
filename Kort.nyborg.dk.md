@@ -12,10 +12,11 @@ Whitelist er placeret her: /opt/gc2/nyborg/sync/whitelist.txt
 Redigeres med Filezilla
 
 Der tilføjes tags til de datasæt, som skal medtages eksternt - indtil vider kun skemaet "vinter"
-De 2 tabeller skal være åbne fra start ?
+De 2 tabeller er åbne fra start.
 
-Website / indstillinger kopieres med cron hver nat. 
+Website og data synkroniseres med cron hver aften omkring midnat. 
 
-Data synkroniseres ??
+link til eksternt vinterkort
+[https://kort.nyborg.dk/app/nyborg_gis/?config=/api/v2/configuration/nyborg_gis/configuration_vinter_63344e3c4b704352182687.json#Basis_kort/12/10.7098/55.2985/_05_07_snedrydning.vinterdata_2022_l,_05_07_snedrydning.vinterdata_2022_f](https://kort.nyborg.dk/app/nyborg_gis/?config=/api/v2/configuration/nyborg_gis/configuration_vinter_63344e3c4b704352182687.json#Basis_kort/12/10.7098/55.2985/_05_07_snedrydning.vinterdata_2022_l,_05_07_snedrydning.vinterdata_2022_f)
 
-*. vinterconfig skal være fast inden fredag d. 14/10 og må ikke ændres grundlæggende får vintersæsonen er ovre
+Kortet er i drift fra d. 14/10 2022 og må ikke ændres grundlæggende før vintersæsonen er ovre
